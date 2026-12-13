@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文语义换行与自然齐边"
+  short_description: "为网页、Figma 和印刷排版优化中英文断行，保留原字距并检查行尾留白"
+  default_prompt: "使用 $cjk-line-wrap 检查中文断词和行尾留白，保持字距和版式不变。"
